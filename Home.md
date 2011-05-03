@@ -1,0 +1,1 @@
+Welcome to the org.ops4j.pax.exam2 wiki!
